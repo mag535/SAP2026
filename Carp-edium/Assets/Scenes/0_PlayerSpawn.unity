@@ -820,7 +820,11 @@ PolygonCollider2D:
       - {x: -27.362623, y: 15.243924}
       - {x: -29.084549, y: 16.634054}
       - {x: -29.628117, y: 16.738731}
-      - {x: -32.346592, y: 18.218695}
+      - {x: -29.882895, y: 19.150291}
+      - {x: -27.583921, y: 20.280436}
+      - {x: -28.203035, y: 20.493912}
+      - {x: -28.195482, y: 21.465109}
+      - {x: -30.64732, y: 20.412834}
       - {x: -32.51168, y: 16.752178}
       - {x: -32.56805, y: 15.632848}
       - {x: -26.334686, y: 11.9726}
@@ -898,7 +902,9 @@ PolygonCollider2D:
       - {x: -1.9012216, y: 20.904829}
       - {x: -3.2674115, y: 22.338675}
       - {x: -12.834299, y: 27.431387}
-      - {x: -27.317297, y: 20.507803}
+      - {x: -28.192324, y: 21.44625}
+      - {x: -28.20254, y: 20.515928}
+      - {x: -26.968456, y: 19.919134}
     - - {x: 0.44303674, y: 13.066237}
       - {x: 1.7021161, y: 13.576042}
       - {x: 0.40103483, y: 14.087935}
@@ -1037,8 +1043,8 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: -722030911
   m_SortingLayer: 4
-  m_SortingOrder: 2
-  m_Sprite: {fileID: 21300000, guid: 5369c35de42d549b0beed73b723cba31, type: 3}
+  m_SortingOrder: 5
+  m_Sprite: {fileID: 21300000, guid: 7b49de9305f7d41d086529eb05114b23, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -1058,7 +1064,7 @@ Transform:
   m_GameObject: {fileID: 644827753}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5.732, y: 5.237, z: 0}
+  m_LocalPosition: {x: -5.72, y: 5.21, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1409,7 +1415,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8948594874251413769, guid: 1101ba05ce9a5ec4bbf7b8128702e48a, type: 3}
       propertyPath: m_SortingOrder
-      value: 5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8948594874251413769, guid: 1101ba05ce9a5ec4bbf7b8128702e48a, type: 3}
       propertyPath: m_SortingLayerID
@@ -1787,7 +1793,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8948594874251413769, guid: 1101ba05ce9a5ec4bbf7b8128702e48a, type: 3}
       propertyPath: m_SortingOrder
-      value: 5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8948594874251413769, guid: 1101ba05ce9a5ec4bbf7b8128702e48a, type: 3}
       propertyPath: m_SortingLayerID
@@ -2175,7 +2181,7 @@ SpriteRenderer:
   m_SortingLayerID: 68332987
   m_SortingLayer: 2
   m_SortingOrder: 2
-  m_Sprite: {fileID: 21300000, guid: 08d6b4e7f21f94da2999b15098c8c3f5, type: 3}
+  m_Sprite: {fileID: 21300000, guid: e49363a5c67cf46119605da51c3c83db, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2195,7 +2201,7 @@ Transform:
   m_GameObject: {fileID: 1332032408}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -5.73, y: 5.21, z: 0}
+  m_LocalPosition: {x: -5.72, y: 5.22, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2736,7 +2742,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8948594874251413769, guid: 1101ba05ce9a5ec4bbf7b8128702e48a, type: 3}
       propertyPath: m_SortingOrder
-      value: 5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8948594874251413769, guid: 1101ba05ce9a5ec4bbf7b8128702e48a, type: 3}
       propertyPath: m_SortingLayerID
@@ -3105,6 +3111,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1215303940}
     m_Modifications:
+    - target: {fileID: 1894966734901101285, guid: 99315876d1c22454e9fe1cb0bea104e7, type: 3}
+      propertyPath: m_SortingOrder
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 3892335233168715520, guid: 99315876d1c22454e9fe1cb0bea104e7, type: 3}
       propertyPath: m_LocalPosition.x
       value: -28.474
@@ -3165,6 +3175,10 @@ PrefabInstance:
     - target: {fileID: 990129978114594865, guid: 37b4348a768c2bd48a4a39340a731c05, type: 3}
       propertyPath: m_Name
       value: QiLinGate (Lose)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6319922398022552183, guid: 37b4348a768c2bd48a4a39340a731c05, type: 3}
+      propertyPath: m_SortingOrder
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8934230848314484626, guid: 37b4348a768c2bd48a4a39340a731c05, type: 3}
       propertyPath: m_LocalPosition.x
@@ -3262,6 +3276,10 @@ PrefabInstance:
     - target: {fileID: 5056724806327096812, guid: 2935404c8f34b4a45811e37882e9821c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7666538451478263817, guid: 2935404c8f34b4a45811e37882e9821c, type: 3}
+      propertyPath: m_SortingOrder
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

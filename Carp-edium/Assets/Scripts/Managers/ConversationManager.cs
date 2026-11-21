@@ -20,7 +20,6 @@ namespace Carp {
         private string _currentGuid;
 
         [SerializeField]
-        private bool conversationIsOver = false;
 
         void Start() {
             EvtSystem.EventDispatcher.AddListener<RequestStartConversation>(StartConversation);
@@ -61,17 +60,20 @@ namespace Carp {
         }
 
         private void SkipTWEffect(RequestSkipTWEffectConversation _) {
+            //Debug.Log("ConversationManager: skipping typewriter effect...");
             EvtSystem.EventDispatcher.Raise<ShowFullDialogue>( new
                     ShowFullDialogue {});
         }
 
         private void HandleNoMoreToShow(NoMoreToShow _) {
+            //Debug.Log("ConversationManager: no more to show");
             ContinueConversation(null);
         }
 
         private void HandleDialogueFullyShown(DialogueFullyShown _) {
+            //Debug.Log("ConversationManager: dialogue fully shown");
             if (!CheckForMoreDialogue()) {
-                conversationIsOver = true;
+                continueObject.SetActive(false);
                 return;
             }
             continueObject.SetActive(true);
@@ -101,12 +103,12 @@ namespace Carp {
 
             // Otherwise, update what current GUID is:
             _currentGuid = nextNode.Guid;
-            conversationIsOver = false;
 
             // Display dialogue
             HandleSpecialDialogue(nextNode);
             SetDialogue();
-            AudioManager.Instance.PlayContinueSFX();
+            EvtSystem.EventDispatcher.Raise<PlayPredeterminedSound>( new
+                    PlayPredeterminedSound { preSound = PredeterminedSounds.CONTINUESFX });
             EvtSystem.EventDispatcher.Raise<ContinueResult>( new
                     ContinueResult { result = true });
         }
@@ -116,13 +118,11 @@ namespace Carp {
             _currentGuid = string.Empty;
             HideDialogueWindow();
             EvtSystem.EventDispatcher.Raise<DialogueEnd>( new DialogueEnd {});
-            conversationIsOver = false;
         }
 
         // End current converstaion and start new one
         private void InterruptConversation(RequestInterruptConversation evt) {
             if (evt.newConversation == null) { return; }
-            conversationIsOver = false;
             HideDialogueWindow();
             EvtSystem.EventDispatcher.Raise<RequestStartConversation>( new
                     RequestStartConversation { start = evt.newConversation });
@@ -234,7 +234,8 @@ namespace Carp {
                     EvtSystem.EventDispatcher.Raise<RequestAddItem>( new
                             RequestAddItem { item = node.trade });
                 }
-                AudioManager.Instance.PlayDeduction();
+                EvtSystem.EventDispatcher.Raise<PlayPredeterminedSound>( new
+                        PlayPredeterminedSound { preSound = PredeterminedSounds.DEDUCTION });
                 return;
             }
 
@@ -254,6 +255,7 @@ namespace Carp {
             EvtSystem.EventDispatcher.RemoveListener<RequestContinueConversation>(ContinueConversation);
             EvtSystem.EventDispatcher.RemoveListener<RequestInterruptConversation>(InterruptConversation);
             EvtSystem.EventDispatcher.RemoveListener<DialogueFullyShown>(HandleDialogueFullyShown);
+            EvtSystem.EventDispatcher.RemoveListener<NoMoreToShow>(HandleNoMoreToShow);
         }
     }
 }

@@ -10,24 +10,26 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 90e6563b0ab9c8bf7b65073d36093afa, type: 3}
-  m_Name: OxSlotClueConvo
+  m_Name: OxBowlClueConvo
   m_EditorClassIdentifier: 
   NodeLinks:
   - BaseNodeGuid: 421c0537-1218-45c8-aacf-013e06b5d0ec
     PortName: Next
-    TargetNodeGuid: 9f335aa4-5870-4d08-967f-ad5f6fa89786
-  - BaseNodeGuid: 9f335aa4-5870-4d08-967f-ad5f6fa89786
+    TargetNodeGuid: e646fb37-71ff-4c37-8fc1-8aaaf725a775
+  - BaseNodeGuid: e646fb37-71ff-4c37-8fc1-8aaaf725a775
     PortName: Next
     TargetNodeGuid: 7ddbbdf7-20cc-466f-88bc-60c6b8c5ce04
   DialogueNodeData:
-  - type: 0
-    Guid: 9f335aa4-5870-4d08-967f-ad5f6fa89786
+  - type: 2
+    Guid: e646fb37-71ff-4c37-8fc1-8aaaf725a775
     speaker: Ox
-    DialogueText: '"Why would there be a slot in the side of a temple?" '
+    DialogueText: '"Offering bowl by the fountain? <color="yellow">Yes, many folks
+      place tokens, coins, and other small valuables in it, praying for luck. </color>
+      Sound like something you''d benefit from?" '
     cost: {fileID: 0}
     trade: {fileID: 0}
     flag: 
-    Position: {x: 279.2, y: 178.40001}
+    Position: {x: 239.2, y: -30.4}
   - type: 4
     Guid: 7ddbbdf7-20cc-466f-88bc-60c6b8c5ce04
     speaker: 
@@ -35,4 +37,4 @@ MonoBehaviour:
     cost: {fileID: 0}
     trade: {fileID: 0}
     flag: 
-    Position: {x: 672.8, y: 209.6}
+    Position: {x: 1267.2, y: 85.6}

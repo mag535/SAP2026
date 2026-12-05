@@ -10,12 +10,13 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 98fc618c54b268a1086ff554f75b1e61, type: 3}
-  m_Name: TokenSlot
+  m_Name: DogClue10 (Bowl)
   m_EditorClassIdentifier: 
-  isNoteEntry: 0
-  objectID: TokenSlot
-  description: 'An unsuspecting slot in the ground. '
+  isNoteEntry: 1
+  objectID: Dog Clue 10 (Bowl)
+  description: 
   sprite: {fileID: 0}
-  longDescription: 'An unsuspecting slot in the ground. '
-  spriteMagnified: {fileID: 21300000, guid: b8cf926195662b742a63366ec0f97355, type: 3}
-  spriteIcon: {fileID: 21300000, guid: b8cf926195662b742a63366ec0f97355, type: 3}
+  longDescription: Small coins and tokens can be offered to the bowl to wish for
+    luck and prosperity
+  spriteMagnified: {fileID: 0}
+  spriteIcon: {fileID: 4227211085033731931, guid: 253112f41fc22f945bbd7388cedaa2e9, type: 3}

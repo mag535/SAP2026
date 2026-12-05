@@ -10,24 +10,26 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 90e6563b0ab9c8bf7b65073d36093afa, type: 3}
-  m_Name: FoxSlotClueConvo
+  m_Name: FoxBowlClueConvo
   m_EditorClassIdentifier: 
   NodeLinks:
   - BaseNodeGuid: 73902274-48f9-4b40-83cc-7890bffec40c
     PortName: Next
-    TargetNodeGuid: c0c210a3-8ab0-4a65-8412-cb3b08d09111
-  - BaseNodeGuid: c0c210a3-8ab0-4a65-8412-cb3b08d09111
+    TargetNodeGuid: 33d91cc0-3a47-447e-ad25-8a8977877619
+  - BaseNodeGuid: 33d91cc0-3a47-447e-ad25-8a8977877619
     PortName: Next
     TargetNodeGuid: 21a5e503-d620-4db9-a71f-ce67c2930f6b
   DialogueNodeData:
-  - type: 0
-    Guid: c0c210a3-8ab0-4a65-8412-cb3b08d09111
-    speaker: Fox
-    DialogueText: '"You know what goes into slots? Tokens."'
+  - type: 2
+    Guid: 33d91cc0-3a47-447e-ad25-8a8977877619
+    speaker: 
+    DialogueText: '"Offering bowl by the fountain? <color="yellow">Yes, many folks
+      place tokens, coins, and other small valuables in it, praying for luck. </color>Sound
+      like something you''d benefit from?" '
     cost: {fileID: 0}
-    trade: {fileID: 0}
+    trade: {fileID: 11400000, guid: 8fe30c6bdaa6e194dbcd5399f336c907, type: 2}
     flag: 
-    Position: {x: 272.8, y: 243.20001}
+    Position: {x: 63.2, y: 380}
   - type: 4
     Guid: 21a5e503-d620-4db9-a71f-ce67c2930f6b
     speaker: 
@@ -35,4 +37,4 @@ MonoBehaviour:
     cost: {fileID: 0}
     trade: {fileID: 0}
     flag: 
-    Position: {x: 597.6, y: 276.80002}
+    Position: {x: 1132.8, y: 656.8}

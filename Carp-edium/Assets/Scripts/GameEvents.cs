@@ -71,6 +71,13 @@ namespace Carp {
     public class ShowFullDialogue : EvtSystem.Event {}
     public class NoMoreToShow : EvtSystem.Event {}
 
+    public class RequestChangeCharacterSpeed : EvtSystem.Event {
+        public float newCharacterSpeed;
+    }
+    public class RequestChangePunctuationDelay : EvtSystem.Event {
+        public float newPunctuationDelay;
+    }
+
     // DESCRIPTION UI ----------------------------------------------------------
     public class RequestDisplayInspected : EvtSystem.Event
     {

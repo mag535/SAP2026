@@ -34,6 +34,8 @@ namespace Carp {
             EvtSystem.EventDispatcher.AddListener<SendDialogueText>(HandleSentDialogue);
             EvtSystem.EventDispatcher.AddListener<DialogueEnd>(HandleDialogueEnd);
             EvtSystem.EventDispatcher.AddListener<ShowFullDialogue>(HandleShowFullDialogue);
+            EvtSystem.EventDispatcher.AddListener<RequestChangeCharacterSpeed>(ChangeCharacterSpeed);
+            EvtSystem.EventDispatcher.AddListener<RequestChangePunctuationDelay>(ChangePunctuationDelay);
             textBox = GetComponent<TMP_Text>();
             _simpleDelay = new WaitForSeconds(1 / charactersPerSecond);
             _interpunctuationDelay = new WaitForSeconds(interpunctuationDelay);
@@ -97,10 +99,23 @@ namespace Carp {
                     DialogueFullyShown {});
         }
 
+        void ChangeCharacterSpeed(RequestChangeCharacterSpeed evt) {
+            charactersPerSecond = evt.newCharacterSpeed;
+            _simpleDelay = new WaitForSeconds(1 / charactersPerSecond);
+        }
+
+        void ChangePunctuationDelay(RequestChangePunctuationDelay evt) {
+            interpunctuationDelay = evt.newPunctuationDelay;
+            _interpunctuationDelay = new WaitForSeconds(interpunctuationDelay);
+        }
+
+
         void OnDestroy() {
             EvtSystem.EventDispatcher.RemoveListener<SendDialogueText>(HandleSentDialogue);
             EvtSystem.EventDispatcher.RemoveListener<DialogueEnd>(HandleDialogueEnd);
             EvtSystem.EventDispatcher.RemoveListener<ShowFullDialogue>(HandleShowFullDialogue);
+            EvtSystem.EventDispatcher.RemoveListener<RequestChangeCharacterSpeed>(ChangeCharacterSpeed);
+            EvtSystem.EventDispatcher.RemoveListener<RequestChangePunctuationDelay>(ChangePunctuationDelay);
         }
     }
 }

@@ -308,17 +308,6 @@
                 },
                 {
                     "name": "",
-                    "id": "8fe1772b-07dd-4c8c-b288-1d3ed0f04a29",
-                    "path": "<Keyboard>/s",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";Keyboard",
-                    "action": "OpenInventory",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
                     "id": "84b760f4-e4b9-40b0-b7ac-d2780df271e7",
                     "path": "<Gamepad>/buttonNorth",
                     "interactions": "",
@@ -331,10 +320,10 @@
                 {
                     "name": "",
                     "id": "724d6d2e-0bbc-47db-9773-2110b5a2281d",
-                    "path": "<Keyboard>/r",
+                    "path": "<Keyboard>/i",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Keyboard&Mouse",
+                    "groups": ";Keyboard&Mouse;Keyboard",
                     "action": "OpenInventory",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -523,17 +512,6 @@
                 },
                 {
                     "name": "",
-                    "id": "30c5e38a-2bf7-4ee6-94bc-cf4c88445227",
-                    "path": "<Keyboard>/s",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": ";Keyboard",
-                    "action": "CloseInventory",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
                     "id": "dbd6bc5a-5d31-47b9-ae76-c8a6826d7f7a",
                     "path": "<Gamepad>/buttonNorth",
                     "interactions": "",
@@ -546,10 +524,10 @@
                 {
                     "name": "",
                     "id": "d8897313-c6d0-4dfe-9fed-c8a0246dee2f",
-                    "path": "<Keyboard>/r",
+                    "path": "<Keyboard>/i",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Keyboard&Mouse",
+                    "groups": ";Keyboard&Mouse;Keyboard",
                     "action": "CloseInventory",
                     "isComposite": false,
                     "isPartOfComposite": false

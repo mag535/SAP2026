@@ -1,5 +1,24 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!243 &-7787605322135535093
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Ambience
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: ed2639a94e16ced99962f62dd387541d
+  m_Children: []
+  m_Volume: 95571c0d4edccde288d7c258049725f7
+  m_Pitch: e40a2e4abdae99c6dbc19ba835cedc66
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: -243209993961354352}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
 --- !u!243 &-6184322090950961133
 AudioMixerGroupController:
   m_ObjectHideFlags: 0
@@ -38,6 +57,20 @@ AudioMixerGroupController:
   m_Mute: 0
   m_Solo: 0
   m_BypassEffects: 0
+--- !u!244 &-243209993961354352
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 410dc97de0730f479959ae633a84c4f3
+  m_EffectName: Attenuation
+  m_MixLevel: e23216e0bad2cdbf49f2ef998156aa4c
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
 --- !u!241 &24100000
 AudioMixerController:
   m_ObjectHideFlags: 0
@@ -54,6 +87,8 @@ AudioMixerController:
   m_EnableSuspend: 1
   m_UpdateMode: 0
   m_ExposedParameters:
+  - guid: 95571c0d4edccde288d7c258049725f7
+    name: AmbienceVolume
   - guid: 8c5ee378b1e2ea71a8a36eebfd230eeb
     name: MasterVolume
   - guid: 245d4e8ec0ccd6df38bd64d3dc4a07e5
@@ -65,6 +100,7 @@ AudioMixerController:
     - 0616a103fe3af1d639f6b9270599cc46
     - d0a890ef49bbc6e8fb2da0dac18aa2a0
     - e381c90aac8cad3c18be7bf7b8579f8a
+    - ed2639a94e16ced99962f62dd387541d
     name: View
   m_CurrentViewIndex: 0
   m_TargetSnapshot: {fileID: 24500006}
@@ -80,6 +116,7 @@ AudioMixerGroupController:
   m_Children:
   - {fileID: -6184322090950961133}
   - {fileID: -5828332472949768503}
+  - {fileID: -7787605322135535093}
   m_Volume: 8c5ee378b1e2ea71a8a36eebfd230eeb
   m_Pitch: e60908ec351a838a4bae38721925a489
   m_Send: 00000000000000000000000000000000
@@ -112,7 +149,8 @@ AudioMixerSnapshotController:
   m_Name: Snapshot
   m_AudioMixer: {fileID: 24100000}
   m_SnapshotID: 86294355e8dc0301dadae2ed441d98b2
-  m_FloatValues: {}
+  m_FloatValues:
+    8c5ee378b1e2ea71a8a36eebfd230eeb: -0.13578874
   m_TransitionOverrides: {}
 --- !u!244 &204091559786765302
 AudioMixerEffectController:

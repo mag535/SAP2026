@@ -46,17 +46,20 @@ namespace Carp {
             uicSource.volume = uiClick.volume;
             uicSource.pitch = uiClick.pitch;
             uicSource.loop = uiClick.loop;
+            uicSource.outputAudioMixerGroup = audioMixer.FindMatchingGroups("SoundEffects")[0];
             dedSource = gameObject.AddComponent<AudioSource>();
             dedSource.clip = deduction.clip;
             dedSource.volume = deduction.volume;
             dedSource.pitch = deduction.pitch;
             dedSource.loop = uiClick.loop;
+            dedSource.outputAudioMixerGroup = audioMixer.FindMatchingGroups("SoundEffects")[0];
             if (pageFlip != null) {
                 pagSource = gameObject.AddComponent<AudioSource>();
                 pagSource.clip = pageFlip.clip;
                 pagSource.volume = pageFlip.volume;
                 pagSource.pitch = pageFlip.pitch;
                 pagSource.loop = pageFlip.loop;
+                pagSource.outputAudioMixerGroup = audioMixer.FindMatchingGroups("SoundEffects")[0];
             }
             if (continueDialogueSFX != null) {
                 conSource = gameObject.AddComponent<AudioSource>();
@@ -64,12 +67,14 @@ namespace Carp {
                 conSource.volume = continueDialogueSFX.volume;
                 conSource.pitch = continueDialogueSFX.pitch;
                 conSource.loop = continueDialogueSFX.loop;
+                conSource.outputAudioMixerGroup = audioMixer.FindMatchingGroups("SoundEffects")[0];
             }
             errSource = gameObject.AddComponent<AudioSource>();
             errSource.clip = errorSFX.clip;
             errSource.volume = errorSFX.volume;
             errSource.pitch = errorSFX.pitch;
             errSource.loop = errorSFX.loop;
+            errSource.outputAudioMixerGroup = audioMixer.FindMatchingGroups("SoundEffects")[0];
 
             // Listeners
             EvtSystem.EventDispatcher.AddListener<PlaySound>(Play);
@@ -100,6 +105,7 @@ namespace Carp {
                 newSource.volume = sound.volume;
                 newSource.pitch = sound.pitch;
                 newSource.loop = sound.loop;
+                newSource.outputAudioMixerGroup = audioMixer.FindMatchingGroups("SoundEffects")[0];
                 newSource.Play();
             } else {
                 bgmSource.Stop();
@@ -107,6 +113,7 @@ namespace Carp {
                 bgmSource.volume = sound.volume;
                 bgmSource.pitch = sound.pitch;
                 bgmSource.loop = sound.loop;
+                bgmSource.outputAudioMixerGroup = audioMixer.FindMatchingGroups("Music")[0];
                 bgmSource.Play();
             }
         }
@@ -181,20 +188,6 @@ namespace Carp {
             } else {
                 bgmSource.Stop();
             }
-        }
-
-        // TODO: connect to sliders in a settings menu
-
-        public void SetMasterVolume(float level) {
-            audioMixer.SetFloat("MasterVolume", level);
-        }
-
-        public void SetSoundEffectsVolume(float level) {
-            audioMixer.SetFloat("SoundEffectsVolume", level);
-        }
-
-        public void SetMusicVolume(float level) {
-            audioMixer.SetFloat("MusicVolume", level);
         }
 
         public void OnDisable() {

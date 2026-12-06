@@ -30,9 +30,9 @@ MonoBehaviour:
     Guid: 7baac4c6-9847-4048-9dc0-85be494007fb
     speaker: Dog
     DialogueText: '"Oh yes! There''s an offering bowl by the fountain for the residents!
-      <color="yellow">It is dedicated to the Gods above. They typically offer tokens,
-      red envelopes, and other trinkets, wishing for wealth, luck, or prosperity."
-      </color>'
+      It is dedicated to the Gods above. <color="yellow">Residents typically place
+      tokens, red envelopes, and other trinkets, in the bowl, wishing for wealth,
+      luck, or prosperity." </color>'
     cost: {fileID: 0}
     trade: {fileID: 11400000, guid: d76b879b24214764db3e47c982649ffb, type: 2}
     flag: 

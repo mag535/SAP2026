@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 98fc618c54b268a1086ff554f75b1e61, type: 3}
   m_Name: OfferingBowl
   m_EditorClassIdentifier: 
-  isNoteEntry: 0
+  isNoteEntry: 1
   objectID: OfferingBowl
-  description: A red offering bowl, placed at the fountain.
+  description: <color="yellow">A red offering bowl, placed at the center of the square.
   sprite: {fileID: 0}
-  longDescription: A red offering bowl, placed at the fountain.
+  longDescription: <color="yellow">A red offering bowl, placed at
   spriteMagnified: {fileID: 21300000, guid: d3523c7ef63c20f429c617ee905e6e29, type: 3}
   spriteIcon: {fileID: 21300000, guid: d3523c7ef63c20f429c617ee905e6e29, type: 3}

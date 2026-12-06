@@ -24,10 +24,10 @@ MonoBehaviour:
     Guid: e646fb37-71ff-4c37-8fc1-8aaaf725a775
     speaker: Ox
     DialogueText: '"Offering bowl by the fountain? <color="yellow">Yes, many folks
-      place tokens, coins, and other small valuables in it, praying for luck. </color>
-      Sound like something you''d benefit from?" '
+      place tokens and other small valuables in it, praying for luck. </color> Sound
+      like something ya would benefit from?" '
     cost: {fileID: 0}
-    trade: {fileID: 0}
+    trade: {fileID: 11400000, guid: 1da8394f78067dc49a37e7f01b365f6b, type: 2}
     flag: 
     Position: {x: 239.2, y: -30.4}
   - type: 4

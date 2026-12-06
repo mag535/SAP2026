@@ -16,6 +16,6 @@ MonoBehaviour:
   objectID: Fox Clue 14 (Bowl)
   description: 
   sprite: {fileID: 0}
-  longDescription: Offering something to the bowl helps manifest luck
+  longDescription: Offering trinkets to the bowl helps manifest luck
   spriteMagnified: {fileID: 0}
   spriteIcon: {fileID: -8676108945931752408, guid: 0c3a6d68f73315f478a322bc1e460096, type: 3}

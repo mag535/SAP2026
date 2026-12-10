@@ -9,17 +9,20 @@ namespace Carp {
         [SerializeField]
         private GameObject firstFocusedButton;
 
+        private bool gameIsPaused;
+
         void Awake() {
             EvtSystem.EventDispatcher.AddListener<TogglePauseMenu>(HandleToggleMenu);
         }
 
         void Start()
         {
-            menu.SetActive(false);
+            gameIsPaused = false;
+            menu.SetActive(gameIsPaused);
         }
 
         void HandleToggleMenu(TogglePauseMenu _) {
-            if (IsActive()) {
+            if (gameIsPaused) {
                 Close();
             } else {
                 Open();
@@ -27,19 +30,17 @@ namespace Carp {
         }
 
         private void Open() {
-            menu.SetActive(true);
+            gameIsPaused = true;
+            menu.SetActive(gameIsPaused);
             EventSystem.current.SetSelectedGameObject(firstFocusedButton);
             EvtSystem.EventDispatcher.Raise<RequestPauseGame>( new RequestPauseGame {});
         }
         
         private void Close() {
-            menu.SetActive(false);
+            gameIsPaused = false;
+            menu.SetActive(gameIsPaused);
             EventSystem.current.SetSelectedGameObject(null);
             EvtSystem.EventDispatcher.Raise<RequestResumeGame>( new RequestResumeGame {});
-        }
-
-        private bool IsActive() {
-            return menu.activeSelf;
         }
 
         void OnDestroy() {

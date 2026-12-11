@@ -1,4 +1,6 @@
+using System.Reflection;
 using UnityEngine;
+using UnityEngine.UI;
 using UnityEngine.EventSystems;
 
 namespace Carp {
@@ -18,7 +20,6 @@ namespace Carp {
         void Start()
         {
             gameIsPaused = false;
-            menu.SetActive(gameIsPaused);
         }
 
         void HandleToggleMenu(TogglePauseMenu _) {
@@ -31,15 +32,25 @@ namespace Carp {
 
         private void Open() {
             gameIsPaused = true;
-            menu.SetActive(gameIsPaused);
-            EventSystem.current.SetSelectedGameObject(firstFocusedButton);
+            
+            var panelCG = menu.GetComponent<CanvasGroup>();
+            panelCG.alpha = 1f;
+            panelCG.blocksRaycasts = gameIsPaused;
+            panelCG.interactable = gameIsPaused;
+
+            //EventSystem.current.SetSelectedGameObject(firstFocusedButton);
             EvtSystem.EventDispatcher.Raise<RequestPauseGame>( new RequestPauseGame {});
         }
         
         private void Close() {
             gameIsPaused = false;
-            menu.SetActive(gameIsPaused);
-            EventSystem.current.SetSelectedGameObject(null);
+            
+            var panelCG = menu.GetComponent<CanvasGroup>();
+            panelCG.alpha = 0f;
+            panelCG.blocksRaycasts = gameIsPaused;
+            panelCG.interactable = gameIsPaused;
+
+            //EventSystem.current.SetSelectedGameObject(null);
             EvtSystem.EventDispatcher.Raise<RequestResumeGame>( new RequestResumeGame {});
         }
 

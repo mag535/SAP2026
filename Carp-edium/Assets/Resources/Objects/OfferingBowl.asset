@@ -16,6 +16,7 @@ MonoBehaviour:
   objectID: OfferingBowl
   description: <color="yellow">A red offering bowl, placed at the center of the square.
   sprite: {fileID: 0}
-  longDescription: <color="yellow">A red offering bowl, placed at
+  longDescription: <color="yellow">A red offering bowl, placed at the center of the
+    square.
   spriteMagnified: {fileID: 21300000, guid: d3523c7ef63c20f429c617ee905e6e29, type: 3}
   spriteIcon: {fileID: 21300000, guid: d3523c7ef63c20f429c617ee905e6e29, type: 3}

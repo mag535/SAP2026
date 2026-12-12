@@ -39,6 +39,9 @@ MonoBehaviour:
     TargetNodeGuid: 121eeafc-1aa3-47d1-adaa-c267b058416b
   - BaseNodeGuid: 121eeafc-1aa3-47d1-adaa-c267b058416b
     PortName: Next
+    TargetNodeGuid: ea809014-d4f8-4863-a8c1-9cb39cd18694
+  - BaseNodeGuid: ea809014-d4f8-4863-a8c1-9cb39cd18694
+    PortName: Next
     TargetNodeGuid: e11fa485-f143-4243-a164-017984685929
   DialogueNodeData:
   - type: 0
@@ -115,3 +118,13 @@ MonoBehaviour:
     trade: {fileID: 0}
     flag: 
     Position: {x: 3344, y: 905.6}
+  - type: 0
+    Guid: ea809014-d4f8-4863-a8c1-9cb39cd18694
+    speaker: Dog
+    DialogueText: '"Remember: sharpening the axe does not delay the work of chopping
+      the wood. Take your time going through all the clues you have found before
+      making a final decision. Best of luck, my carp friend!"'
+    cost: {fileID: 0}
+    trade: {fileID: 0}
+    flag: 
+    Position: {x: 2982.4, y: 1030.4}

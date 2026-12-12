@@ -95,11 +95,5 @@ namespace Carp {
                 }
             }
         }
-
-        public void SwitchToNotebook(InputAction.CallbackContext context) {
-            if (context.canceled) {
-                EvtSystem.EventDispatcher.Raise<
-            }
-        }
     }
 }

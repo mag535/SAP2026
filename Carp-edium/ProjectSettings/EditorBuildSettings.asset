@@ -35,6 +35,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/7_SnakeEnding.unity
     guid: 27ee92be8e7c55c9685645f175e2f0b6
+  - enabled: 1
+    path: Assets/Scenes/Credits.unity
+    guid: e275a40b3fe688d439c908115b6cdd4e
   m_configObjects:
     com.unity.input.settings: {fileID: 11400000, guid: 50b4f629b71338fe88305ac2bb0aa2dc, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

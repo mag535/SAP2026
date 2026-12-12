@@ -612,10 +612,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0
   m_PhysicalUnit: 3
@@ -728,8 +728,8 @@ MonoBehaviour:
     - Animator, Character Artist\n\n\nJonathan Mahogany Jr. - Sound Designer/Music\n\n\nMelissa
     Gray - Programmer\n\n\nAdrien Wagner - Level Design, Game Design\n\n\nCamila
     Bermudez - Background Artist\n\n\n\n\nSpecial Thanks to:\n\nOur Families\n\t\t\t\t\t\t\t\nGameheads
-    and Staff\n\nMichael Jones\n\nJason Wong\n\nEmily Douglas\n\nKyleel Goings\n\nGrace
-    Liu\n\n Gaurav Mathur\n\t\t\t\t\t\t\t\t\t       \n\n\n\n\nThanks For Playing!\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n"
+    and Staff\n\nMichael Jones\n\nJason Wong\n\nEmily Douglas\n\nMar Gutteter\n\nGrace
+    Liu\n\nGaurav Mathur\n\t\t\t\t\t\t\t\t\t       \n\n\n\n\nThanks For Playing!\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 5927d4b569fcd9443bc1f06aed638104, type: 2}
   m_sharedMaterial: {fileID: 8911186857897725719, guid: 5927d4b569fcd9443bc1f06aed638104, type: 2}
@@ -795,7 +795,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: -1652.0667, w: -1042.2063}
+  m_margin: {x: 0, y: 0, z: -1652.0667, w: -2267.2188}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0

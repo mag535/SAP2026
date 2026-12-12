@@ -38,7 +38,7 @@ namespace Carp {
             panelCG.blocksRaycasts = gameIsPaused;
             panelCG.interactable = gameIsPaused;
 
-            //EventSystem.current.SetSelectedGameObject(firstFocusedButton);
+            EventSystem.current.SetSelectedGameObject(firstFocusedButton);
             EvtSystem.EventDispatcher.Raise<RequestPauseGame>( new RequestPauseGame {});
         }
         
@@ -50,7 +50,7 @@ namespace Carp {
             panelCG.blocksRaycasts = gameIsPaused;
             panelCG.interactable = gameIsPaused;
 
-            //EventSystem.current.SetSelectedGameObject(null);
+            EventSystem.current.SetSelectedGameObject(null);
             EvtSystem.EventDispatcher.Raise<RequestResumeGame>( new RequestResumeGame {});
         }
 

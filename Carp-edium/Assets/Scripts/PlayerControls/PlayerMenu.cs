@@ -20,8 +20,12 @@ namespace Carp {
 
         public void TogglePauseMenu(InputAction.CallbackContext context) {
             if (context.canceled) {
-                Debug.Log("(" + gameObject.name + ") Released: PAUSE BUTTON");
-                EvtSystem.EventDispatcher.Raise<TogglePauseMenu>( new TogglePauseMenu {});
+                EvtSystem.EventDispatcher.Raise<RequestCloseNotebook>( new 
+                        RequestCloseNotebook {});
+                EvtSystem.EventDispatcher.Raise<RequestCloseInventory>( new 
+                        RequestCloseInventory {});
+                EvtSystem.EventDispatcher.Raise<TogglePauseMenu>( new 
+                        TogglePauseMenu {});
             }
         }
 

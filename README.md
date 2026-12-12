@@ -7,10 +7,10 @@ This is a game project made for Gameheads' 2026 Summer Acceleration Program.
 ## Mythos Production
 
 [Serena Cai](https://www.linkedin.com/in/serena-cai-29b359318/) - PM, UX/UI, Narrative Design.  
-[Monu Katoa]() - Animator, Artist.  
+[Monu Katoa](https://www.linkedin.com/in/monu-katoa-9181a7368/) - Animator, Artist.  
 [Jonathan Mahogany](https://www.linkedin.com/in/jonathan-mahogany-jr-8503b720a/) - Sound Design.  
 [Melissa Gray](https://www.linkedin.com/in/mag2001/) - Programming.  
-[Adrien Wagner]() - Level Design, Game Design.  
+[Adrien Wagner](https://www.linkedin.com/in/adrien-w-17b499b0/) - Level Design, Game Design.  
 [Camila Bermudez](https://www.instagram.com/camila.b.psd?avpt=NTc4MTIwNjQ2YQ%3D%3D&utm_source=qr) - Artist.
 
 ## Carp-edium

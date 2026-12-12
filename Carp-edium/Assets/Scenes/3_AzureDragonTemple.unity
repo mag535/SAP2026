@@ -688,14 +688,6 @@ PrefabInstance:
       propertyPath: m_Offset.y
       value: -0.8855132
       objectReference: {fileID: 0}
-    - target: {fileID: 634350141973477069, guid: daf79418704189143855e6044f5481aa, type: 3}
-      propertyPath: m_SpriteTilingProperty.oldSize.x
-      value: 5.0001874
-      objectReference: {fileID: 0}
-    - target: {fileID: 634350141973477069, guid: daf79418704189143855e6044f5481aa, type: 3}
-      propertyPath: m_SpriteTilingProperty.oldSize.y
-      value: 3.13
-      objectReference: {fileID: 0}
     - target: {fileID: 2023941316555132495, guid: daf79418704189143855e6044f5481aa, type: 3}
       propertyPath: m_Name
       value: Dragon and Tortoise Paintings
@@ -927,18 +919,6 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 630533623590559575, guid: e7dde4353fcb03646a2beb7a2d705281, type: 3}
-      propertyPath: m_Size.x
-      value: 19.19
-      objectReference: {fileID: 0}
-    - target: {fileID: 630533623590559575, guid: e7dde4353fcb03646a2beb7a2d705281, type: 3}
-      propertyPath: m_Size.y
-      value: 10.59
-      objectReference: {fileID: 0}
-    - target: {fileID: 630533623590559575, guid: e7dde4353fcb03646a2beb7a2d705281, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: -2467384594851845279, guid: 088f19a5e0896f145871564700bd39d7, type: 3}
-    - target: {fileID: 630533623590559575, guid: e7dde4353fcb03646a2beb7a2d705281, type: 3}
       propertyPath: m_SortingOrder
       value: 1
       objectReference: {fileID: 0}
@@ -957,22 +937,6 @@ PrefabInstance:
     - target: {fileID: 634350141973477069, guid: e7dde4353fcb03646a2beb7a2d705281, type: 3}
       propertyPath: m_Offset.y
       value: -0.3484466
-      objectReference: {fileID: 0}
-    - target: {fileID: 634350141973477069, guid: e7dde4353fcb03646a2beb7a2d705281, type: 3}
-      propertyPath: m_SpriteTilingProperty.newSize.x
-      value: 19.19
-      objectReference: {fileID: 0}
-    - target: {fileID: 634350141973477069, guid: e7dde4353fcb03646a2beb7a2d705281, type: 3}
-      propertyPath: m_SpriteTilingProperty.newSize.y
-      value: 10.58
-      objectReference: {fileID: 0}
-    - target: {fileID: 634350141973477069, guid: e7dde4353fcb03646a2beb7a2d705281, type: 3}
-      propertyPath: m_SpriteTilingProperty.oldSize.x
-      value: 6.3966665
-      objectReference: {fileID: 0}
-    - target: {fileID: 634350141973477069, guid: e7dde4353fcb03646a2beb7a2d705281, type: 3}
-      propertyPath: m_SpriteTilingProperty.oldSize.y
-      value: 3.5266666
       objectReference: {fileID: 0}
     - target: {fileID: 2023941316555132495, guid: e7dde4353fcb03646a2beb7a2d705281, type: 3}
       propertyPath: m_Name
@@ -1667,23 +1631,7 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 630533623590559575, guid: 0bfcef8c0630a1e458c50662a5744fbd, type: 3}
-      propertyPath: m_Size.x
-      value: 15.72
-      objectReference: {fileID: 0}
-    - target: {fileID: 630533623590559575, guid: 0bfcef8c0630a1e458c50662a5744fbd, type: 3}
-      propertyPath: m_Size.y
-      value: 9.31
-      objectReference: {fileID: 0}
-    - target: {fileID: 630533623590559575, guid: 0bfcef8c0630a1e458c50662a5744fbd, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 7774476878591907073, guid: ff7e6bf57ece98c49b908397e4e1019e, type: 3}
-    - target: {fileID: 630533623590559575, guid: 0bfcef8c0630a1e458c50662a5744fbd, type: 3}
       propertyPath: m_SortingOrder
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 630533623590559575, guid: 0bfcef8c0630a1e458c50662a5744fbd, type: 3}
-      propertyPath: m_WasSpriteAssigned
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 634350141973477069, guid: 0bfcef8c0630a1e458c50662a5744fbd, type: 3}
@@ -1705,14 +1653,6 @@ PrefabInstance:
     - target: {fileID: 634350141973477069, guid: 0bfcef8c0630a1e458c50662a5744fbd, type: 3}
       propertyPath: m_Offset.y
       value: -0.38547897
-      objectReference: {fileID: 0}
-    - target: {fileID: 634350141973477069, guid: 0bfcef8c0630a1e458c50662a5744fbd, type: 3}
-      propertyPath: m_SpriteTilingProperty.oldSize.x
-      value: 6.04
-      objectReference: {fileID: 0}
-    - target: {fileID: 634350141973477069, guid: 0bfcef8c0630a1e458c50662a5744fbd, type: 3}
-      propertyPath: m_SpriteTilingProperty.oldSize.y
-      value: 4.28
       objectReference: {fileID: 0}
     - target: {fileID: 2023941316555132495, guid: 0bfcef8c0630a1e458c50662a5744fbd, type: 3}
       propertyPath: m_Name

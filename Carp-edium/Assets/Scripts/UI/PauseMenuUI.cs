@@ -1,4 +1,6 @@
+using System.Reflection;
 using UnityEngine;
+using UnityEngine.UI;
 using UnityEngine.EventSystems;
 
 namespace Carp {
@@ -9,17 +11,19 @@ namespace Carp {
         [SerializeField]
         private GameObject firstFocusedButton;
 
+        private bool gameIsPaused;
+
         void Awake() {
             EvtSystem.EventDispatcher.AddListener<TogglePauseMenu>(HandleToggleMenu);
         }
 
         void Start()
         {
-            menu.SetActive(false);
+            gameIsPaused = false;
         }
 
         void HandleToggleMenu(TogglePauseMenu _) {
-            if (IsActive()) {
+            if (gameIsPaused) {
                 Close();
             } else {
                 Open();
@@ -27,19 +31,27 @@ namespace Carp {
         }
 
         private void Open() {
-            menu.SetActive(true);
-            EventSystem.current.SetSelectedGameObject(firstFocusedButton);
+            gameIsPaused = true;
+            
+            var panelCG = menu.GetComponent<CanvasGroup>();
+            panelCG.alpha = 1f;
+            panelCG.blocksRaycasts = gameIsPaused;
+            panelCG.interactable = gameIsPaused;
+
+            //EventSystem.current.SetSelectedGameObject(firstFocusedButton);
             EvtSystem.EventDispatcher.Raise<RequestPauseGame>( new RequestPauseGame {});
         }
         
         private void Close() {
-            menu.SetActive(false);
-            EventSystem.current.SetSelectedGameObject(null);
-            EvtSystem.EventDispatcher.Raise<RequestResumeGame>( new RequestResumeGame {});
-        }
+            gameIsPaused = false;
+            
+            var panelCG = menu.GetComponent<CanvasGroup>();
+            panelCG.alpha = 0f;
+            panelCG.blocksRaycasts = gameIsPaused;
+            panelCG.interactable = gameIsPaused;
 
-        private bool IsActive() {
-            return menu.activeSelf;
+            //EventSystem.current.SetSelectedGameObject(null);
+            EvtSystem.EventDispatcher.Raise<RequestResumeGame>( new RequestResumeGame {});
         }
 
         void OnDestroy() {

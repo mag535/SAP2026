@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 6602027084514959450}
   - component: {fileID: 8022350243523778113}
   - component: {fileID: 5735194079447355343}
+  - component: {fileID: 7069047148761473735}
   m_Layer: 8
   m_Name: Animation
   m_TagString: Untagged
@@ -96,8 +97,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 1988449737
+  m_SortingLayer: 3
   m_SortingOrder: 0
   m_Sprite: {fileID: -6432805223064486900, guid: 0278e29df3822144c8a384709e567f10, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -110,6 +111,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &7069047148761473735
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 263741993409027986}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 974651dd4ff8128bca793534814372af, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &7377896284718713836
 PrefabInstance:
   m_ObjectHideFlags: 0

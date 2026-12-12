@@ -18,9 +18,9 @@ namespace Carp {
         }
 
         private void Pause() {
-            Time.timeScale = 0;
             EvtSystem.EventDispatcher.Raise<SetActionMap>( new SetActionMap {
                     actionMap = "UI" });
+            Time.timeScale = 0;
         }
         
         private void Resume() {

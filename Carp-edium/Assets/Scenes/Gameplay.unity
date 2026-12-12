@@ -1189,6 +1189,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6775853206603239425, guid: f4f51e66ca0ba799e82bded883c7c026, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1405479350}
+    - target: {fileID: 6775853206603239425, guid: f4f51e66ca0ba799e82bded883c7c026, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: ReturnToMainFromPause
+      objectReference: {fileID: 0}
+    - target: {fileID: 6775853206603239425, guid: f4f51e66ca0ba799e82bded883c7c026, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: Carp.PauseMenu, Assembly-CSharp
+      objectReference: {fileID: 0}
     - target: {fileID: 8046229398667914293, guid: f4f51e66ca0ba799e82bded883c7c026, type: 3}
       propertyPath: m_Name
       value: PauseMenuV2

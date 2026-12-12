@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90e6563b0ab9c8bf7b65073d36093afa, type: 3}
+  m_Name: DogBowlClueConvo
+  m_EditorClassIdentifier: 
+  NodeLinks:
+  - BaseNodeGuid: f8a245bd-4c19-44e2-99be-49412a671659
+    PortName: Next
+    TargetNodeGuid: 7baac4c6-9847-4048-9dc0-85be494007fb
+  - BaseNodeGuid: 7baac4c6-9847-4048-9dc0-85be494007fb
+    PortName: Next
+    TargetNodeGuid: dca5cb9a-2708-423d-9d62-1cd2973beb67
+  - BaseNodeGuid: dca5cb9a-2708-423d-9d62-1cd2973beb67
+    PortName: Next
+    TargetNodeGuid: d0875211-f830-4abe-be6d-38a18ae0b2a4
+  - BaseNodeGuid: d0875211-f830-4abe-be6d-38a18ae0b2a4
+    PortName: Next
+    TargetNodeGuid: 940e9e57-af90-4635-8ed2-1f6d4a2cc155
+  DialogueNodeData:
+  - type: 2
+    Guid: 7baac4c6-9847-4048-9dc0-85be494007fb
+    speaker: Dog
+    DialogueText: '"Oh yes! There''s an offering bowl by the fountain for the residents!
+      It is dedicated to the Gods above. <color="yellow">Residents typically place
+      tokens, red envelopes, and other trinkets, in the bowl, wishing for wealth,
+      luck, or prosperity." </color>'
+    cost: {fileID: 0}
+    trade: {fileID: 11400000, guid: d76b879b24214764db3e47c982649ffb, type: 2}
+    flag: 
+    Position: {x: 255.2, y: 149.6}
+  - type: 0
+    Guid: dca5cb9a-2708-423d-9d62-1cd2973beb67
+    speaker: Dog
+    DialogueText: ' "But sadly, it has been empty recently because few people have
+      passed by."'
+    cost: {fileID: 0}
+    trade: {fileID: 0}
+    flag: 
+    Position: {x: 1602.4, y: 289.6}
+  - type: 0
+    Guid: d0875211-f830-4abe-be6d-38a18ae0b2a4
+    speaker: Dog
+    DialogueText: '"Maybe if you offer something to the Gods, they''ll help you find
+      the Dragon Gate!"'
+    cost: {fileID: 0}
+    trade: {fileID: 0}
+    flag: 
+    Position: {x: 1650.4, y: 472.80002}
+  - type: 4
+    Guid: 940e9e57-af90-4635-8ed2-1f6d4a2cc155
+    speaker: 
+    DialogueText: END OF CONVERSATION
+    cost: {fileID: 0}
+    trade: {fileID: 0}
+    flag: 
+    Position: {x: 2280.8, y: 466.4}

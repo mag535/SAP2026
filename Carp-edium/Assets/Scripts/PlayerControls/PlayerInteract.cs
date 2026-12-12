@@ -31,6 +31,13 @@ namespace Carp {
 
         void HandleSetActionMap(SetActionMap evt) {
             playerInput.SwitchCurrentActionMap(evt.actionMap);
+            /*
+            if (evt.actionMap == "UI") {
+                playerInput.enabled = false;
+            } else if (evt.actionMap == "Game") {
+                playerInput.enabled = true;
+            }
+            */
         }
 
         // Triggers when the player walks close enough to an interactable game

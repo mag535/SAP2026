@@ -162,11 +162,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3191345613141783707, guid: ca5eaea207d0daa8898f3e9b20ea0909, type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.x
-      value: 0.856
+      value: 1.128
       objectReference: {fileID: 0}
     - target: {fileID: 3191345613141783707, guid: ca5eaea207d0daa8898f3e9b20ea0909, type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.y
-      value: 1.08
+      value: 0.852
       objectReference: {fileID: 0}
     - target: {fileID: 8840102181299619749, guid: ca5eaea207d0daa8898f3e9b20ea0909, type: 3}
       propertyPath: m_LocalPosition.x
@@ -210,12 +210,12 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8884152298615517204, guid: ca5eaea207d0daa8898f3e9b20ea0909, type: 3}
       propertyPath: m_Name
-      value: Slot Prefab Variant
+      value: Offering Bowl
       objectReference: {fileID: 0}
     - target: {fileID: 8910887872736737343, guid: ca5eaea207d0daa8898f3e9b20ea0909, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: b8cf926195662b742a63366ec0f97355, type: 3}
+      objectReference: {fileID: 21300000, guid: d3523c7ef63c20f429c617ee905e6e29, type: 3}
     - target: {fileID: 8910887872736737343, guid: ca5eaea207d0daa8898f3e9b20ea0909, type: 3}
       propertyPath: m_Color.b
       value: 1
@@ -240,16 +240,39 @@ PrefabInstance:
       propertyPath: m_MaskInteraction
       value: 2
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4306452597491947129, guid: ca5eaea207d0daa8898f3e9b20ea0909, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 8840102181299619749, guid: ca5eaea207d0daa8898f3e9b20ea0909, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1695014567945795908}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8884152298615517204, guid: ca5eaea207d0daa8898f3e9b20ea0909, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -1362398902803051876}
   m_SourcePrefab: {fileID: 100100000, guid: ca5eaea207d0daa8898f3e9b20ea0909, type: 3}
 --- !u!4 &4757593046248970874 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8840102181299619749, guid: ca5eaea207d0daa8898f3e9b20ea0909, type: 3}
   m_PrefabInstance: {fileID: 4082521531434720735}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &4891717069621325259 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8884152298615517204, guid: ca5eaea207d0daa8898f3e9b20ea0909, type: 3}
+  m_PrefabInstance: {fileID: 4082521531434720735}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &-1362398902803051876
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4891717069621325259}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d1472b06beae9f8e81c5f167fa4a62c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  soundEffect: {fileID: 11400000, guid: 7a6be7f66c9f3d8478bcc28f276c88c4, type: 2}
+  objectData: {fileID: 11400000, guid: c05f460f67e38bf47b18ca81cc8b1889, type: 2}

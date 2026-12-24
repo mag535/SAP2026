@@ -24,7 +24,7 @@ enlightenment that grants any carp lucky to pass through it the ability to
 ascend and become a dragon! Search for clues in town and question the locals. 
 But be careful, not everyone is rooting for you.
 
-[Watch the game trialer on Gameheads' Youtube channel!](https://youtu.be/kBWzgNJ-Xbw)
+[Watch the game trailer on Gameheads' YouTube channel!](https://youtu.be/kBWzgNJ-Xbw)
 
 ![Game screenshot 1](misc/screenshot_1.png)
 
